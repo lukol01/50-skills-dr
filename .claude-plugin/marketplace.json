@@ -1,0 +1,23 @@
+{
+  "name": "lucas-dr",
+  "owner": {
+    "name": "Lucas Oliveira",
+    "url": "https://github.com/lukol01"
+  },
+  "metadata": {
+    "description": "Skills de Direct Response para Claude Code, por Lucas Oliveira."
+  },
+  "plugins": [
+    {
+      "name": "skills-dr",
+      "source": "./plugins/skills-dr",
+      "description": "50 skills de Direct Response — pesquisa, oferta, copy, criativo, trafego e diagnostico — com metodo proprio dentro.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Lucas Oliveira"
+      },
+      "category": "marketing",
+      "keywords": ["direct-response", "copywriting", "trafego-pago", "oferta", "criativo"]
+    }
+  ]
+}
