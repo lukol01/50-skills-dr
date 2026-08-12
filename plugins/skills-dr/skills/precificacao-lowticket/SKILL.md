@@ -1,6 +1,6 @@
 ---
 name: precificacao-lowticket
-description: Define preco de low ticket, ARPU liquido, CPA-alvo, margem e ponto de equilibrio. Use quando o usuario perguntar "quanto cobrar", "qual preco colocar", "qual meu CPA maximo", "estou pagando caro pela venda", "esse ROAS ta bom", "quanto posso gastar por venda", ou quando precisar decidir escalar, manter ou pausar uma campanha pelo numero.
+description: Define o preco de uma oferta low ticket — ticket, ARPU liquido, margem apos taxas e ponto de equilibrio. Use quando o usuario perguntar "quanto cobrar", "qual preco colocar", "esse ticket fecha a conta", "qual minha margem", "quanto sobra por venda", ou antes de subir trafego numa oferta nova. Para a regua de decisao de trafego (CPA maximo, faixas de ROAS, escalar ou pausar), use a skill cpa-alvo.
 ---
 
 # Precificacao de Low Ticket
@@ -92,25 +92,7 @@ CPA-alvo = 31,17 / 1,3 = R$ 23,98
 Ou seja: pagar mais de ~R$ 24 por venda naquela oferta e prejuizo estrutural, mesmo com "venda
 acontecendo".
 
-## Passo 3 — Faixas de ROAS e o que fazer em cada uma
-
-O ROAS observado nao e nota. E **instrucao de acao**:
-
-| ROAS observado | Leitura | Acao |
-|---|---|---|
-| >= 1,5 | Folga real de margem | Pode ser agressivo: subir orcamento, abrir novos publicos, testar criativo novo com verba maior |
-| 1,3 a 1,5 | Saudavel | Manter. Ajuste fino, sem movimento brusco |
-| Perto de 1,3 (por cima) | No limite | Postura conservadora: nao sobe verba, corta o que puxa a media pra baixo |
-| < 1,3 | Abaixo do minimo | Aparar (cortar anuncio/conjunto/publico pior) ou pausar |
-
-Regra de decisao: **nao mexa em campanha lucrativa por impulso**. Acima de 1,5 o movimento e
-escalar, nao "otimizar". Abaixo de 1,3, apare o pior antes de matar tudo — muitas vezes um unico
-anuncio ou publico esta puxando a media.
-
-Avalie em mais de uma janela (dia, 7 dias, desde o inicio). Um dia ruim nao decide nada; 7 dias
-abaixo de 1,3 decide.
-
-## Passo 4 — Ponto de equilibrio
+## Passo 3 — Ponto de equilibrio
 
 ```
 Ponto de equilibrio (vendas/dia) = custo fixo diario / (ARPU liquido - CPA medio)
@@ -202,27 +184,21 @@ esteira nao tem o mesmo ROAS minimo viavel.
 Entregue sempre nesta forma:
 
 ```
-ARPU LIQUIDO
+ARPU LIQUIDO   R$ __   (base: dado real n=__ | estimativa)
   Composicao: principal / bump / upsell / downsell
   Deducoes: taxa efetiva, antecipacao, reembolso, custo variavel
-  ARPU liquido: R$ __
-  Base: dado real (n=__) ou estimativa
 
-CPA-ALVO
-  CPA-alvo = ARPU liquido / 1,3 = R$ __
-  Teto absoluto (ROAS 1,0, so referencia): R$ __
+CPA-ALVO = ARPU / 1,3 = R$ __     (teto ROAS 1,0, so referencia: R$ __)
 
 FAIXAS DE ACAO
-  Escalar acima de ROAS 1,5  -> CPA abaixo de R$ __
-  Manter 1,3 a 1,5           -> CPA entre R$ __ e R$ __
-  Aparar/pausar abaixo de 1,3-> CPA acima de R$ __
+  Escalar (ROAS >=1,5)      -> CPA abaixo de R$ __
+  Manter (1,3 a 1,5)        -> CPA entre R$ __ e R$ __
+  Aparar/pausar (<1,3)      -> CPA acima de R$ __
 
-PONTO DE EQUILIBRIO
-  __ vendas/dia
+PONTO DE EQUILIBRIO: __ vendas/dia
 
 RECOMENDACAO
-  Faixa de ticket sugerida e por que
-  O que testar primeiro
+  Faixa de ticket sugerida e por que / o que testar primeiro
   O que falta pra melhorar o ARPU (bump? upsell? taxa?)
 ```
 

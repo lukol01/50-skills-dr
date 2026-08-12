@@ -226,25 +226,16 @@ ESTEIRA DESENHADA
   Downsell: forma de reducao e preco
   Upsell 2 / cross-sell (se aplicavel): produto e justificativa
 
-PAGINA DE UPSELL 1 — COPY COMPLETA
-  1. Reconhecimento da compra
-  2. Ponte logica (texto ou roteiro de video de 30-90s)
-  3. Oferta unica (o que e / resolve / De-Por / recebe agora)
-  4. Escassez real da pagina
-  5. Botao de aceite
-  6. Botao de recusa
+PAGINA DE UPSELL 1 — COPY COMPLETA (os 6 blocos, na ordem)
+  reconhecimento / ponte logica (texto ou roteiro de 30-90s) / oferta unica
+  / escassez real / botao de aceite / botao de recusa
 
-PAGINA DE DOWNSELL — COPY COMPLETA
-  Mesma estrutura, com reconhecimento da recusa
+PAGINA DE DOWNSELL — mesma estrutura, com reconhecimento da recusa
 
 IMPACTO NO ARPU
-  Contribuicao estimada por etapa
-  Novo ARPU liquido
-  Novo CPA-alvo (ARPU / 1,3)
+  Contribuicao estimada por etapa -> novo ARPU liquido -> novo CPA-alvo (ARPU / 1,3)
 
-MEDICAO
-  Aceite esperado por etapa
-  O que testar primeiro
+MEDICAO: aceite esperado por etapa, o que testar primeiro
 ```
 
 ## Proximo passo

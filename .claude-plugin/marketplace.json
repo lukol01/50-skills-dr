@@ -12,7 +12,7 @@
       "name": "skills-dr",
       "source": "./plugins/skills-dr",
       "description": "50 skills de Direct Response — pesquisa, oferta, copy, criativo, trafego e diagnostico — com metodo proprio dentro.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Lucas Oliveira"
       },

@@ -202,26 +202,16 @@ do que qualquer outro.
 ## Saida
 
 ```
-INSUMOS
-  Resultado / mecanismo / palavras do avatar / nomes ja usados no nicho
-
-20 CANDIDATOS
-  Agrupados pelos 6 padroes
-
-TABELA DE FILTRO (8 finalistas)
-  Pontuacao nos 6 criterios
-
-3 FINALISTAS — CHECAGEM
-  Relatorio de disponibilidade de cada um (formato acima)
+INSUMOS: resultado / mecanismo / palavras do avatar / nomes ja usados no nicho
+20 CANDIDATOS: agrupados pelos 6 padroes
+TABELA DE FILTRO: 8 finalistas pontuados nos 6 criterios
+3 FINALISTAS: relatorio de disponibilidade de cada um (formato acima)
 
 RECOMENDACAO
-  Nome do produto: __
-  Nome do mecanismo: __
-  Nomes dos bonus: __
-  Nome da garantia: __
+  Produto: __ | Mecanismo: __ | Bonus: __ | Garantia: __
   Por que este conjunto e coerente entre si
   Variacao de dominio sugerida
-  Ressalva legal: busca no INPI e indicio, nao parecer juridico
+  Ressalva: busca no INPI e indicio, nao parecer juridico
 ```
 
 ## Proximo passo

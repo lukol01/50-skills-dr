@@ -95,11 +95,11 @@ briefing do backend, de graca.
 
 Ordene por **(demanda evidente) / (custo de entrega)**:
 
-1. Escolha o problema do **estagio 1**, nao o do estagio 3. E o que mais gente tem.
-2. Prefira o tipo com **menor custo de entrega** que resolva aquele problema. Backend de
-   acompanhamento vende bem e quebra a operacao se voce vender demais.
-3. Nao lance recorrencia como primeiro backend. Recorrencia exige entrega continua e retencao —
-   e uma operacao inteira nova. Ver `churn-prevention` se ja existir.
+1. Ataque o problema do **estagio 1**, nao o do estagio 3. E o que mais gente tem.
+2. Prefira o tipo com **menor custo de entrega** que resolva aquele problema. Acompanhamento vende
+   bem e quebra a operacao se voce vender demais.
+3. Nao lance recorrencia como primeiro backend — exige entrega continua e retencao, e uma
+   operacao inteira nova.
 4. Valide antes de produzir: ofereca pra base e veja se compra **antes** de gravar tudo.
 
 ## Timing por tipo
@@ -126,19 +126,14 @@ ele ainda nao abriu o produto, a oferta seguinte soa como cobranca.
 
 Nao ofereca por calendario apenas. Combine tempo com **sinal de comportamento**:
 
-**Sinais fortes (ofereca):**
-- Consumiu a maior parte do front (progresso na area de membros)
-- Respondeu e-mail, mandou mensagem, perguntou "e depois disso?"
-- Relatou resultado inicial, mesmo pequeno
-- Comprou o bump ou o upsell — comprador que compra de novo compra de novo
-- Perguntou algo que o front nao cobre (a pergunta E o backend)
-- Passou do prazo de garantia sem pedir reembolso
+**Ofereca quando:** consumiu a maior parte do front; respondeu e-mail ou perguntou "e depois
+disso?"; relatou resultado inicial, mesmo pequeno; comprou bump ou upsell (quem compra de novo
+compra de novo); perguntou algo que o front nao cobre (a pergunta E o backend); passou do prazo
+de garantia sem pedir reembolso.
 
-**Sinais de que NAO esta pronto (nao ofereca ainda):**
-- Nao abriu o produto
-- Pediu suporte por problema de acesso ainda nao resolvido
-- Esta dentro da janela de garantia e reclamou de algo
-- Ja recusou duas ofertas seguidas — pare a sequencia e volte a entregar valor
+**Nao ofereca ainda quando:** nao abriu o produto; pediu suporte por problema de acesso nao
+resolvido; esta dentro da garantia e reclamou de algo; ja recusou duas ofertas seguidas — pare a
+sequencia e volte a entregar valor.
 
 **Segmentacao minima:** separe a base em (a) consumiu, (b) comprou mas nao consumiu, (c) pediu
 reembolso. Nunca mande a mesma oferta pros tres. Quem nao consumiu recebe conteudo de ativacao,
@@ -160,17 +155,12 @@ Descontando: taxas, reembolsos, chargebacks, custo variavel de entrega
 Reporte sempre com a janela explicita: "LTV 30d", "LTV 90d", "LTV 180d". LTV sem janela nao
 significa nada.
 
-**Uso correto do LTV:**
-- Decidir **qual backend** produzir a seguir (qual gerou mais receita por comprador)
-- Decidir **quanto investir em produto e entrega**
-- Comparar qualidade de coortes por canal/campanha (o canal que traz melhor LTV merece mais
-  atencao)
-- Dar folga de decisao quando o front ja fecha conta
+**Uso correto:** decidir qual backend produzir a seguir (qual gerou mais receita por comprador);
+decidir quanto investir em produto e entrega; comparar qualidade de coortes por canal/campanha; e
+dar folga de decisao quando o front ja fecha conta.
 
-**Uso incorreto:**
-- Substituir o CPA-alvo do front
-- Justificar ROAS abaixo de 1,3 no front
-- Projetar LTV futuro com base em coorte de 30 dias
+**Uso incorreto:** substituir o CPA-alvo do front; justificar ROAS abaixo de 1,3; projetar LTV
+futuro com base em coorte de 30 dias.
 
 ## Sequencia de oferta — modelo
 
@@ -224,20 +214,13 @@ MAPA DA JORNADA
   Fonte dos problemas: suporte / pesquisa / suposicao (marque qual)
 
 BACKEND 1 — RECOMENDADO
-  Tipo: __
-  Promessa: __
-  Ticket sugerido: __
-  Custo de entrega e capacidade maxima: __
-  Timing de oferta: __
-  Sinais de prontidao a monitorar: __
-  Como validar antes de produzir: __
+  Tipo / promessa / ticket sugerido
+  Custo de entrega e capacidade maxima
+  Timing de oferta e sinais de prontidao a monitorar
+  Como validar antes de produzir
 
-SEQUENCIA DE OFERTA
-  Cronograma D0 a D30+, com segmentacao por consumo
-
-MEDICAO
-  LTV por coorte, janelas 30/90/180d
-  Contribuicao esperada de cada backend
+SEQUENCIA DE OFERTA: cronograma D0 a D30+, com segmentacao por consumo
+MEDICAO: LTV por coorte (30/90/180d), contribuicao esperada de cada backend
 
 CHECAGEM OBRIGATORIA
   O front se paga sozinho hoje? (ROAS >= 1,3 sobre ARPU liquido)

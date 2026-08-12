@@ -228,20 +228,14 @@ portanto, o CPA-alvo. Rode `precificacao-lowticket` de novo.
 
 ```
 BUMP ESCOLHIDO
-  Produto: __
-  Rota: proxima objecao | proxima etapa
-  Preco: R$ __ (__% do principal)
-  Por que este: __
+  Produto: __ | Rota: proxima objecao | proxima etapa
+  Preco: R$ __ (__% do principal) | Por que este: __
 
 MICROCOPY
-  Tag: __
-  Titulo: __
-  Descricao: __
-  Preco: De R$ __ por R$ __
-  Checkbox: __
+  Tag: __ | Titulo: __ | Descricao: __
+  Preco: De R$ __ por R$ __ | Checkbox: __
 
-BANNER
-  Briefing pronto pra gerador de imagem (2,4:1)
+BANNER: briefing pronto pra gerador de imagem (2,4:1)
 
 MEDICAO
   Aceite esperado inicial e impacto estimado no ARPU

@@ -217,18 +217,13 @@ GARANTIA DEFINIDA
   Estrutura: camada 1 (prazo, incondicional) + camada 2 (prazo, condicao)
   Justificativa por nicho e por ticket
 
-REDACAO
-  Versao completa (para a secao de garantia)
-  Versao curta (para repetir perto do CTA)
+REDACAO: versao completa (secao) + versao curta (repetir perto do CTA)
 
 OPERACAO
-  Canal de solicitacao: __
-  Prazo de processamento: __
-  Quem executa: __
+  Canal de solicitacao / prazo de processamento / quem executa
   Impacto estimado no reembolso e no ARPU liquido
 
-CHECKLIST DE COERENCIA
-  Copy x plataforma x termos de uso — divergencias encontradas
+CHECKLIST DE COERENCIA: copy x plataforma x termos — divergencias encontradas
 ```
 
 ## Proximo passo
